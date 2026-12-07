@@ -38,7 +38,7 @@ def trajectories(out_dir, lam=(50.0, 50.0, 10.0, 10.0), seed=0, **kw):
         fig.colorbar(im, ax=ax, fraction=0.03, pad=0.02, label="residual uncertainty $\\xi$")
         fig.tight_layout()
         path = os.path.join(out_dir, f"trajectories_{name}.png")
-        fig.savefig(path, dpi=200)
+        fig.savefig(path, dpi=200, bbox_inches="tight", pad_inches=0.02)
         plt.close(fig)
         print("wrote", path)
 

@@ -425,7 +425,7 @@ def figure(data, out):
     axes[0].legend(fontsize=8, loc="lower left", framealpha=0.95)
     fig.tight_layout()
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-    fig.savefig(out, dpi=200, bbox_inches="tight")
+    fig.savefig(out, dpi=200, bbox_inches="tight", pad_inches=0.02)
     print("% wrote", out)
 
 
