@@ -1,0 +1,245 @@
+% ===== closed loop, main study: levels by planner (mean), and paired difference from selfish [95% CI], Holm over this block
+% --- [10,10,10,10]
+%   map unexplored              : selfish 0.461; value 0.3475 (d -0.114 +-0.017, -25%**, p 1.8e-12); central 0.3443 (d -0.117 +-0.016, -25%**, p 1.8e-12)
+%   hazard zone unexplored      : selfish 0.9322; value 0.6516 (d -0.281 +-0.024, -30%**, p 1.8e-12); central 0.6431 (d -0.289 +-0.027, -31%**, p 1.8e-12)
+%   safe zone unexplored        : selfish 0.2786; value 0.2313 (d -0.0474 +-0.022, -17%**, p 6.3e-05); central 0.2317 (d -0.047 +-0.02, -17%**, p 3.5e-05)
+%   steps in hazard zone, high  : selfish 0.008594; value 0.1147 (d +0.106 +-0.023, +1235%**, p 1e-07); central 0.1219 (d +0.113 +-0.027, +1318%**, p 1.7e-07)
+%   steps in hazard zone, low   : selfish 0.008594; value 0.1147 (d +0.106 +-0.023, +1235%**, p 1e-07); central 0.1219 (d +0.113 +-0.027, +1318%**, p 1.7e-07)
+%   exposure, high              : selfish 2.738; value 9.849 (d +7.11 +-0.92, +260%**, p 1.8e-12); central 10.09 (d +7.35 +-1, +269%**, p 1.8e-12)
+%   exposure, low               : selfish 2.738; value 9.849 (d +7.11 +-0.92, +260%**, p 1.8e-12); central 10.09 (d +7.35 +-1, +269%**, p 1.8e-12)
+%   value-weighted exposure     : selfish 109.5; value 394 (d +284 +-37, +260%**, p 1.8e-12); central 403.7 (d +294 +-40, +269%**, p 1.8e-12)
+%   total exposure              : selfish 10.95; value 39.4 (d +28.4 +-3.7, +260%**, p 1.8e-12); central 40.37 (d +29.4 +-4, +269%**, p 1.8e-12)
+%   min pairwise distance       : selfish 0.32; value 0.3009 (d -0.0191 +-0.016, -6%, p 0.017); central 0.3011 (d -0.019 +-0.015, -6%, p 0.024)
+%   path overlap                : selfish 70.55; value 51.26 (d -19.3 +-9.9, -27%**, p 0.00018); central 52.55 (d -18 +-10, -26%, p 0.0029)
+% --- [50,50,10,10]
+%   map unexplored              : selfish 0.461; value 0.2855 (d -0.176 +-0.021, -38%**, p 1.8e-12); equal 0.3475 (d -0.114 +-0.017, -25%**, p 1.8e-12); central 0.2879 (d -0.173 +-0.02, -38%**, p 1.8e-12)
+%   hazard zone unexplored      : selfish 0.9322; value 0.4194 (d -0.513 +-0.032, -55%**, p 1.8e-12); equal 0.6516 (d -0.281 +-0.024, -30%**, p 1.8e-12); central 0.4316 (d -0.501 +-0.034, -54%**, p 1.8e-12)
+%   safe zone unexplored        : selfish 0.2786; value 0.2373 (d -0.0413 +-0.02, -15%**, p 6.7e-05); equal 0.2313 (d -0.0474 +-0.022, -17%**, p 6.3e-05); central 0.2363 (d -0.0424 +-0.019, -15%**, p 6.4e-06)
+%   steps in hazard zone, high  : selfish 0.009687; value 0.01219 (d +0.0025 +-0.0074, +26%, p 0.47); equal 0.1016 (d +0.0919 +-0.033, +948%**, p 2.9e-06); central 0.01313 (d +0.00344 +-0.0074, +35%, p 0.35)
+%   steps in hazard zone, low   : selfish 0.0075; value 0.3634 (d +0.356 +-0.042, +4746%**, p 3.5e-08); equal 0.1278 (d +0.12 +-0.035, +1604%**, p 1.7e-07); central 0.3491 (d +0.342 +-0.041, +4554%**, p 5.2e-08)
+%   exposure, high              : selfish 2.82; value 3.811 (d +0.991 +-0.42, +35%**, p 1.3e-05); equal 9.258 (d +6.44 +-1.2, +228%**, p 1.8e-12); central 3.943 (d +1.12 +-0.46, +40%**, p 8.8e-06)
+%   exposure, low               : selfish 2.655; value 32.06 (d +29.4 +-3.4, +1107%**, p 1.8e-12); equal 10.44 (d +7.78 +-1.5, +293%**, p 3.6e-12); central 31.2 (d +28.5 +-3.3, +1075%**, p 1.8e-12)
+%   value-weighted exposure     : selfish 335.1; value 1022 (d +687 +-86, +205%**, p 1.8e-12); equal 1135 (d +799 +-1.2e+02, +239%**, p 1.8e-12); central 1018 (d +683 +-93, +204%**, p 3.6e-12)
+%   total exposure              : selfish 10.95; value 71.74 (d +60.8 +-7, +555%**, p 1.8e-12); equal 39.4 (d +28.4 +-3.7, +260%**, p 1.8e-12); central 70.28 (d +59.3 +-6.9, +542%**, p 1.8e-12)
+%   min pairwise distance       : selfish 0.32; value 0.3062 (d -0.0138 +-0.016, -4%, p 0.25); equal 0.3009 (d -0.0191 +-0.016, -6%, p 0.017); central 0.3035 (d -0.0165 +-0.016, -5%, p 0.043)
+%   path overlap                : selfish 70.55; value 40.56 (d -30 +-9.8, -43%**, p 8.2e-08); equal 51.26 (d -19.3 +-9.9, -27%**, p 0.00018); central 43.55 (d -27 +-11, -38%**, p 2.4e-06)
+% --- [10,10,1,1]
+%   map unexplored              : selfish 0.461; value 0.2801 (d -0.181 +-0.019, -39%**, p 1.8e-12); equal 0.3475 (d -0.114 +-0.017, -25%**, p 1.8e-12); central 0.2815 (d -0.18 +-0.02, -39%**, p 1.8e-12)
+%   hazard zone unexplored      : selfish 0.9322; value 0.3918 (d -0.54 +-0.027, -58%**, p 1.8e-12); equal 0.6516 (d -0.281 +-0.024, -30%**, p 1.8e-12); central 0.3824 (d -0.55 +-0.026, -59%**, p 1.8e-12)
+%   safe zone unexplored        : selfish 0.2786; value 0.2392 (d -0.0394 +-0.017, -14%**, p 2.4e-06); equal 0.2313 (d -0.0474 +-0.022, -17%**, p 6.3e-05); central 0.2433 (d -0.0353 +-0.019, -13%**, p 0.00013)
+%   steps in hazard zone, high  : selfish 0.009687; value 0.01188 (d +0.00219 +-0.008, +23%, p 0.47); equal 0.1016 (d +0.0919 +-0.033, +948%**, p 2.9e-06); central 0.01125 (d +0.00156 +-0.0075, +16%, p 0.59)
+%   steps in hazard zone, low   : selfish 0.0075; value 0.3744 (d +0.367 +-0.039, +4892%**, p 3.5e-08); equal 0.1278 (d +0.12 +-0.035, +1604%**, p 1.7e-07); central 0.3769 (d +0.369 +-0.036, +4925%**, p 3.5e-08)
+%   exposure, high              : selfish 2.82; value 3.629 (d +0.809 +-0.41, +29%*, p 0.00051); equal 9.258 (d +6.44 +-1.2, +228%**, p 1.8e-12); central 3.616 (d +0.796 +-0.43, +28%*, p 0.0019)
+%   exposure, low               : selfish 2.655; value 35.75 (d +33.1 +-3.3, +1246%**, p 1.8e-12); equal 10.44 (d +7.78 +-1.5, +293%**, p 3.6e-12); central 36.6 (d +33.9 +-3.1, +1278%**, p 1.8e-12)
+%   value-weighted exposure     : selfish 61.71; value 144.1 (d +82.4 +-11, +133%**, p 1.8e-12); equal 206 (d +144 +-25, +234%**, p 1.8e-12); central 145.5 (d +83.8 +-11, +136%**, p 1.8e-12)
+%   total exposure              : selfish 10.95; value 78.76 (d +67.8 +-6.7, +619%**, p 1.8e-12); equal 39.4 (d +28.4 +-3.7, +260%**, p 1.8e-12); central 80.43 (d +69.5 +-6.3, +634%**, p 1.8e-12)
+%   min pairwise distance       : selfish 0.32; value 0.3091 (d -0.0109 +-0.014, -3%, p 0.19); equal 0.3009 (d -0.0191 +-0.016, -6%, p 0.017); central 0.3053 (d -0.0147 +-0.016, -5%, p 0.086)
+%   path overlap                : selfish 70.55; value 40.01 (d -30.5 +-9.1, -43%**, p 2.7e-08); equal 51.26 (d -19.3 +-9.9, -27%**, p 0.00018); central 42.95 (d -27.6 +-11, -39%**, p 1.7e-06)
+% --- [50,10,10,10]
+%   map unexplored              : selfish 0.461; value 0.2922 (d -0.169 +-0.021, -37%**, p 1.8e-12); equal 0.3475 (d -0.114 +-0.017, -25%**, p 1.8e-12); central 0.2941 (d -0.167 +-0.021, -36%**, p 1.8e-12)
+%   hazard zone unexplored      : selfish 0.9322; value 0.4596 (d -0.473 +-0.032, -51%**, p 1.8e-12); equal 0.6516 (d -0.281 +-0.024, -30%**, p 1.8e-12); central 0.4617 (d -0.471 +-0.032, -50%**, p 1.8e-12)
+%   safe zone unexplored        : selfish 0.2786; value 0.2314 (d -0.0472 +-0.018, -17%**, p 3.9e-07); equal 0.2313 (d -0.0474 +-0.022, -17%**, p 6.3e-05); central 0.2305 (d -0.0481 +-0.02, -17%**, p 2e-06)
+%   steps in hazard zone, high  : selfish 0.01437; value 0.01437 (d +0 +-0.0091, +0%, p 1); equal 0.1 (d +0.0856 +-0.05, +596%**, p 0.00033); central 0.01375 (d -0.000625 +-0.0046, -4%, p 0.65)
+%   steps in hazard zone, low   : selfish 0.006667; value 0.2604 (d +0.254 +-0.034, +3806%**, p 3.5e-08); equal 0.1196 (d +0.113 +-0.024, +1694%**, p 7.7e-08); central 0.2523 (d +0.246 +-0.029, +3684%**, p 3.5e-08)
+%   exposure, high              : selfish 2.877; value 3.028 (d +0.15 +-0.39, +5%, p 0.98); equal 8.772 (d +5.9 +-1.8, +205%**, p 3.8e-10); central 3.048 (d +0.17 +-0.36, +6%, p 0.89)
+%   exposure, low               : selfish 2.691; value 20.01 (d +17.3 +-2.2, +644%**, p 1.8e-12); equal 10.21 (d +7.52 +-0.93, +279%**, p 1.8e-12); central 19.65 (d +17 +-2.1, +630%**, p 1.8e-12)
+%   value-weighted exposure     : selfish 224.6; value 751.8 (d +527 +-73, +235%**, p 1.8e-12); equal 744.9 (d +520 +-1e+02, +232%**, p 1.8e-12); central 741.7 (d +517 +-70, +230%**, p 1.8e-12)
+%   total exposure              : selfish 10.95; value 63.07 (d +52.1 +-6.7, +476%**, p 1.8e-12); equal 39.4 (d +28.4 +-3.7, +260%**, p 1.8e-12); central 61.98 (d +51 +-6.5, +466%**, p 1.8e-12)
+%   min pairwise distance       : selfish 0.32; value 0.3062 (d -0.0138 +-0.016, -4%, p 0.1); equal 0.3009 (d -0.0191 +-0.016, -6%, p 0.017); central 0.2991 (d -0.0209 +-0.015, -7%, p 0.021)
+%   path overlap                : selfish 70.55; value 41.59 (d -29 +-9.3, -41%**, p 3.5e-08); equal 51.26 (d -19.3 +-9.9, -27%**, p 0.00018); central 42.64 (d -27.9 +-9.5, -40%**, p 1.6e-07)
+% --- value-based minus equal weights, paired over seeds (closed loop)
+%   (Holm over these 27 comparisons: q)
+%   [50,50,10,10] map unexplored              : equal 0.3475, value 0.2855, d -0.062 +-0.0081 (-18%), p 1.8e-12, q 4.9e-11
+%   [50,50,10,10] hazard zone unexplored      : equal 0.6516, value 0.4194, d -0.232 +-0.027 (-36%), p 1.8e-12, q 4.9e-11
+%   [50,50,10,10] safe zone unexplored        : equal 0.2313, value 0.2373, d +0.00602 +-0.012 (+3%), p 0.17, q 0.68
+%   [50,50,10,10] steps in hazard zone, high  : equal 0.1016, value 0.01219, d -0.0894 +-0.031 (-88%), p 6.1e-07, q 4.9e-06
+%   [50,50,10,10] steps in hazard zone, low   : equal 0.1278, value 0.3634, d +0.236 +-0.038 (+184%), p 4.1e-08, q 3.9e-07
+%   [50,50,10,10] exposure, high              : equal 9.258, value 3.811, d -5.45 +-1.1 (-59%), p 1.8e-12, q 4.9e-11
+%   [50,50,10,10] exposure, low               : equal 10.44, value 32.06, d +21.6 +-2.9 (+207%), p 1.8e-12, q 4.9e-11
+%   [50,50,10,10] value-weighted exposure     : equal 1135, value 1022, d -112 +-87 (-10%), p 0.021, q 0.1
+%   [50,50,10,10] total exposure              : equal 39.4, value 71.74, d +32.3 +-4.7 (+82%), p 1.8e-12, q 4.9e-11
+%   [10,10,1,1] map unexplored              : equal 0.3475, value 0.2801, d -0.0674 +-0.01 (-19%), p 3.6e-12, q 5.1e-11
+%   [10,10,1,1] hazard zone unexplored      : equal 0.6516, value 0.3918, d -0.26 +-0.026 (-40%), p 1.8e-12, q 4.9e-11
+%   [10,10,1,1] safe zone unexplored        : equal 0.2313, value 0.2392, d +0.00798 +-0.013 (+3%), p 0.19, q 0.68
+%   [10,10,1,1] steps in hazard zone, high  : equal 0.1016, value 0.01188, d -0.0897 +-0.03 (-88%), p 6.1e-07, q 4.9e-06
+%   [10,10,1,1] steps in hazard zone, low   : equal 0.1278, value 0.3744, d +0.247 +-0.035 (+193%), p 3.8e-08, q 3.9e-07
+%   [10,10,1,1] exposure, high              : equal 9.258, value 3.629, d -5.63 +-1.1 (-61%), p 1.8e-12, q 4.9e-11
+%   [10,10,1,1] exposure, low               : equal 10.44, value 35.75, d +25.3 +-2.8 (+242%), p 1.8e-12, q 4.9e-11
+%   [10,10,1,1] value-weighted exposure     : equal 206, value 144.1, d -62 +-20 (-30%), p 2.7e-08, q 3.2e-07
+%   [10,10,1,1] total exposure              : equal 39.4, value 78.76, d +39.4 +-4.7 (+100%), p 1.8e-12, q 4.9e-11
+%   [50,10,10,10] map unexplored              : equal 0.3475, value 0.2922, d -0.0553 +-0.0094 (-16%), p 1.8e-12, q 4.9e-11
+%   [50,10,10,10] hazard zone unexplored      : equal 0.6516, value 0.4596, d -0.192 +-0.028 (-29%), p 1.8e-12, q 4.9e-11
+%   [50,10,10,10] safe zone unexplored        : equal 0.2313, value 0.2314, d +0.000149 +-0.014 (+0%), p 0.82, q 1
+%   [50,10,10,10] steps in hazard zone, high  : equal 0.1, value 0.01437, d -0.0856 +-0.048 (-86%), p 0.00013, q 0.00081
+%   [50,10,10,10] steps in hazard zone, low   : equal 0.1196, value 0.2604, d +0.141 +-0.026 (+118%), p 3.5e-08, q 3.9e-07
+%   [50,10,10,10] exposure, high              : equal 8.772, value 3.028, d -5.74 +-1.8 (-65%), p 6.7e-10, q 8.8e-09
+%   [50,10,10,10] exposure, low               : equal 10.21, value 20.01, d +9.81 +-1.7 (+96%), p 1.8e-12, q 4.9e-11
+%   [50,10,10,10] value-weighted exposure     : equal 744.9, value 751.8, d +6.95 +-89 (+1%), p 0.75, q 1
+%   [50,10,10,10] total exposure              : equal 39.4, value 63.07, d +23.7 +-4.9 (+60%), p 1.8e-12, q 4.9e-11
+% ===== Table II (state-matched): profile | rounds won | dPhi +- half | dPhi relative (%) | du high | du low
+%   [10,10,10,10] value: Phi selfish 2245, dPhi rel +1.9%; planned exposure selfish high 0.269 low 0.269; rel change high +188% low +188%; u selfish high 56.12 low 56.12; team information rel +18.1% (p 1.8e-12); usum d +4.32 (p 0.0004)
+%   [50,50,10,10] value: Phi selfish 7357, dPhi rel +9.0%; planned exposure selfish high 0.158 low 0.703; rel change high +84% low +261%; u selfish high 63.13 low 52.19; team information rel +20.9% (p 1.8e-12); usum d -23.3 (p 1.8e-12)
+%   [10,10,1,1] value: Phi selfish 1390, dPhi rel +11.4%; planned exposure selfish high 0.157 low 0.816; rel change high +79% low +248%; u selfish high 64.39 low 51.18; team information rel +19.4% (p 1.8e-12); usum d -33.3 (p 1.8e-12)
+%   [50,10,10,10] value: Phi selfish 4802, dPhi rel +7.4%; planned exposure selfish high 0.174 low 0.453; rel change high +33% low +249%; u selfish high 62.12 low 56.53; team information rel +20.7% (p 1.8e-12); usum d -14.4 (p 6.7e-10)
+%   [50,50,10,10] equal: Phi selfish 6751, dPhi rel +2.8%; planned exposure selfish high 0.259 low 0.280; rel change high +181% low +193%; u selfish high 56.33 low 55.92; team information rel +18.1% (p 1.8e-12); usum d +4.32 (p 0.0004)
+%   [10,10,1,1] equal: Phi selfish 1238, dPhi rel +3.0%; planned exposure selfish high 0.259 low 0.280; rel change high +181% low +193%; u selfish high 56.33 low 55.92; team information rel +18.1% (p 1.8e-12); usum d +4.32 (p 0.0004)
+%   [50,10,10,10] equal: Phi selfish 4494, dPhi rel +3.4%; planned exposure selfish high 0.264 low 0.271; rel change high +160% low +197%; u selfish high 56.22 low 56.09; team information rel +18.1% (p 1.8e-12); usum d +4.32 (p 0.0004)
+\multicolumn{6}{l}{\textit{Altruistic (value-based)}} \\
+$[10,10,10,10]$ & $65$ & $+43\pm23^{**}$ & $+1.9$ & $+1.1^{**}$ & $+1.1^{**}$ \\
+$[50,50,10,10]$ & $87$ & $+664\pm82^{**}$ & $+9.0$ & $+11.2^{**}$ & $-22.9^{**}$ \\
+$[10,10,1,1]$ & $88$ & $+159\pm15^{**}$ & $+11.4$ & $+10.7^{**}$ & $-27.3^{**}$ \\
+$[50,10,10,10]$ & $83$ & $+355\pm49^{**}$ & $+7.4$ & $+12.5^{**}$ & $-9.0^{**}$ \\
+\multicolumn{6}{l}{\textit{Equal-weight cooperative}} \\
+$[50,50,10,10]$ & $66$ & $+188\pm118^{*}$ & $+2.8$ & $+1.8$ & $+0.3$ \\
+$[10,10,1,1]$ & $65$ & $+37\pm25^{*}$ & $+3.0$ & $+1.8$ & $+0.3$ \\
+$[50,10,10,10]$ & $68$ & $+154\pm78^{**}$ & $+3.4$ & $+2.8^{*}$ & $+0.5$ \\
+% --- along selfish runs (altruistic second plan minus selfish plan)
+%   [10,10,10,10]: rounds won 95%, dPhi +417 +-41 (+19.0%), p=1.82e-12
+%   [50,50,10,10]: rounds won 94%, dPhi +1.7e+03 +-1.7e+02 (+25.8%), p=1.82e-12
+%   [10,10,1,1]: rounds won 94%, dPhi +350 +-34 (+29.1%), p=1.82e-12
+%   [50,10,10,10]: rounds won 95%, dPhi +1.22e+03 +-1.2e+02 (+27.9%), p=1.82e-12
+% --- centralized minus sequential (state-matched)
+%   [10,10,10,10]: won 59%, dPhi -5.69 +-6.3 (-0.2%), p=0.132; grad evals/round central 448 vs sequential 192
+%   [50,50,10,10]: won 62%, dPhi -11.4 +-19 (-0.1%), p=0.436; grad evals/round central 439 vs sequential 190
+%   [10,10,1,1]: won 61%, dPhi -3.13 +-4 (-0.2%), p=0.0641; grad evals/round central 472 vs sequential 193
+%   [50,10,10,10]: won 59%, dPhi -9.58 +-11 (-0.2%), p=0.15; grad evals/round central 449 vs sequential 189
+% --- value minus equal, state-matched differences paired over seeds
+%   [50,50,10,10] phi: value +663.7, equal +188.3, diff +475.4 +-134, p 2.7e-09
+%   [50,50,10,10] uhigh: value +11.21, equal +1.814, diff +9.398 +-1.63, p 1.82e-12
+%   [50,50,10,10] ulow: value -22.87, equal +0.3454, diff -23.22 +-2.27, p 1.82e-12
+%   [50,50,10,10] usum: value -23.32, equal +4.319, diff -27.64 +-3.14, p 1.82e-12
+%   [50,50,10,10] expohigh: value +0.133, equal +0.4694, diff -0.3364 +-0.0562, p 1.82e-12
+%   [50,50,10,10] expolow: value +1.838, equal +0.5419, diff +1.297 +-0.14, p 1.82e-12
+%   [10,10,1,1] phi: value +158.6, equal +36.97, diff +121.6 +-29.7, p 2.49e-10
+%   [10,10,1,1] uhigh: value +10.66, equal +1.814, diff +8.847 +-1.59, p 1.82e-12
+%   [10,10,1,1] ulow: value -27.31, equal +0.3454, diff -27.65 +-2.25, p 1.82e-12
+%   [10,10,1,1] usum: value -33.3, equal +4.319, diff -37.61 +-3.94, p 1.82e-12
+%   [10,10,1,1] expohigh: value +0.1242, equal +0.4694, diff -0.3452 +-0.059, p 1.82e-12
+%   [10,10,1,1] expolow: value +2.024, equal +0.5419, diff +1.482 +-0.127, p 1.82e-12
+%   [50,10,10,10] phi: value +355.3, equal +154.4, diff +200.8 +-93.1, p 7.2e-05
+%   [50,10,10,10] uhigh: value +12.48, equal +2.781, diff +9.699 +-2.13, p 3.64e-12
+%   [50,10,10,10] ulow: value -8.958, equal +0.5124, diff -9.471 +-1.26, p 1.82e-12
+%   [50,10,10,10] usum: value -14.39, equal +4.319, diff -18.71 +-3.26, p 1.82e-12
+%   [50,10,10,10] expohigh: value +0.05711, equal +0.4213, diff -0.3642 +-0.0923, p 6e-11
+%   [50,10,10,10] expolow: value +1.129, equal +0.5337, diff +0.5948 +-0.08, p 1.82e-12
+% ===== diagnostics, main: 600 trials, 160 altruistic trials
+%   largest decrease of Phi over sweeps in any altruistic round: -0.0e+00
+%   altruistic planner: median residual 9.5e-05; rounds at the sweep limit 25.2%; sweeps/round 5.28; gradient evaluations/round 191
+%   Hessian of Phi negative definite in 0.0% of altruistic planning rounds; 10-10-10-10 0.0%, 50-50-10-10 0.0%, 10-10-1-1 0.0%, 50-10-10-10 0.0%
+% ===== sensitivity study, altruistic against selfish: variation | rounds won | hazard zone unexplored: selfish, altruistic | exposure high: selfish, altruistic | exposure low: selfish, altruistic
+%   baseline: map unexplored 0.470 -> 0.287 (p 1.9e-09); vw exposure 335.2 -> 1077; steps hz high 0.006 -> 0.012 (p 0.11), low 0.007 -> 0.390; exposure high p 6e-06 rel +40%, low rel +1164%; Phi selfish 7235
+%   kappa=10: map unexplored 0.416 -> 0.277 (p 1.9e-09); vw exposure 629.3 -> 1474; steps hz high 0.021 -> 0.054 (p 0.02), low 0.013 -> 0.388; exposure high p 0.00019 rel +42%, low rel +569%; Phi selfish 7898
+%   kappa=40: map unexplored 0.517 -> 0.351 (p 1.9e-09); vw exposure 202.2 -> 638.4; steps hz high 0.006 -> 0.006 (p 1), low 0.007 -> 0.284; exposure high p 2.3e-06 rel +37%, low rel +1010%; Phi selfish 6104
+%   beta=0: map unexplored 0.374 -> 0.264 (p 1.9e-09); vw exposure 336.5 -> 637.6; steps hz high 0.051 -> 0.107 (p 0.0006), low 0.048 -> 0.358; exposure high p 0.00087 rel +45%, low rel +326%; Phi selfish 8517
+%   beta=1: map unexplored 0.426 -> 0.269 (p 1.9e-09); vw exposure 300.9 -> 769.1; steps hz high 0.007 -> 0.023 (p 0.0032), low 0.008 -> 0.396; exposure high p 3e-05 rel +46%, low rel +661%; Phi selfish 7966
+%   beta=10: map unexplored 0.513 -> 0.368 (p 1.9e-09); vw exposure 498.5 -> 1309; steps hz high 0.010 -> 0.019 (p 0.59), low 0.011 -> 0.229; exposure high p 2.6e-07 rel +31%, low rel +753%; Phi selfish 5764
+%   alpha=0: map unexplored 0.474 -> 0.292 (p 1.9e-09); vw exposure 340.3 -> 1083; steps hz high 0.006 -> 0.012 (p 0.066), low 0.007 -> 0.379; exposure high p 0.00011 rel +45%, low rel +1160%; Phi selfish 7161
+%   alpha=5: map unexplored 0.469 -> 0.290 (p 1.9e-09); vw exposure 335.1 -> 1073; steps hz high 0.006 -> 0.014 (p 0.11), low 0.007 -> 0.389; exposure high p 6.3e-05 rel +42%, low rel +1125%; Phi selfish 7216
+%   alpha=20: map unexplored 0.473 -> 0.291 (p 1.9e-09); vw exposure 339.7 -> 1052; steps hz high 0.007 -> 0.010 (p 0.18), low 0.007 -> 0.377; exposure high p 3.5e-05 rel +35%, low rel +1116%; Phi selfish 7217
+%   sigmaR=0.05: map unexplored 0.477 -> 0.292 (p 1.9e-09); vw exposure 328.5 -> 1081; steps hz high 0.006 -> 0.016 (p 0.042), low 0.007 -> 0.374; exposure high p 0.00042 rel +53%, low rel +1100%; Phi selfish 7139
+%   sigmaR=0.2: map unexplored 0.477 -> 0.292 (p 1.9e-09); vw exposure 337.5 -> 1045; steps hz high 0.007 -> 0.013 (p 0.18), low 0.007 -> 0.366; exposure high p 0.00011 rel +41%, low rel +1014%; Phi selfish 7103
+%   sigmaK=0.07: map unexplored 0.646 -> 0.558 (p 1.9e-09); vw exposure 298.9 -> 798.9; steps hz high 0.014 -> 0.015 (p 0.59), low 0.006 -> 0.218; exposure high p 3.9e-05 rel +38%, low rel +874%; Phi selfish 4569
+%   sigmaK=0.15: map unexplored 0.238 -> 0.073 (p 1.9e-09); vw exposure 408.4 -> 941.3; steps hz high 0.016 -> 0.040 (p 0.0038), low 0.007 -> 0.378; exposure high p 0.0011 rel +31%, low rel +602%; Phi selfish 9237
+%   T=2: map unexplored 0.477 -> 0.294 (p 1.9e-09); vw exposure 345.8 -> 1082; steps hz high 0.006 -> 0.015 (p 0.1), low 0.007 -> 0.373; exposure high p 0.00038 rel +42%, low rel +1124%; Phi selfish 4843
+%   T=5: map unexplored 0.465 -> 0.286 (p 1.9e-09); vw exposure 337.2 -> 1040; steps hz high 0.009 -> 0.013 (p 0.21), low 0.009 -> 0.370; exposure high p 0.0019 rel +31%, low rel +1042%; Phi selfish 1.238e+04
+%   hazards=1: map unexplored 0.367 -> 0.269 (p 1.9e-09); vw exposure 187.1 -> 546.7; steps hz high 0.002 -> 0.005 (p 0.18), low 0.003 -> 0.193; exposure high p 0.42 rel +24%, low rel +979%; Phi selfish 8596
+%   hazards=3: map unexplored 0.553 -> 0.314 (p 1.9e-09); vw exposure 509.2 -> 1530; steps hz high 0.013 -> 0.024 (p 0.012), low 0.015 -> 0.536; exposure high p 2.6e-08 rel +42%, low rel +957%; Phi selfish 5904
+%   ratio=2: map unexplored 0.470 -> 0.334 (p 1.9e-09); vw exposure 166.5 -> 605.7; steps hz high 0.006 -> 0.037 (p 0.0033), low 0.007 -> 0.292; exposure high p 3.7e-09 rel +100%, low rel +605%; Phi selfish 3338
+%   ratio=25: map unexplored 0.470 -> 0.279 (p 1.9e-09); vw exposure 1460 -> 2537; steps hz high 0.006 -> 0.010 (p 0.18), low 0.007 -> 0.436; exposure high p 0.035 rel +21%, low rel +1450%; Phi selfish 3.348e+04
+%   n=2: map unexplored 0.641 -> 0.579 (p 1.9e-09); vw exposure 176.9 -> 331.8; steps hz high 0.011 -> 0.011 (p 1), low 0.013 -> 0.175; exposure high p 0.97 rel +1%, low rel +393%; Phi selfish 2245
+%   n=6: map unexplored 0.374 -> 0.141 (p 1.9e-09); vw exposure 470.5 -> 1687; steps hz high 0.009 -> 0.026 (p 0.0045), low 0.009 -> 0.366; exposure high p 6.1e-08 rel +97%, low rel +1077%; Phi selfish 1.291e+04
+%   n=8: map unexplored 0.348 -> 0.068 (p 1.9e-09); vw exposure 724.2 -> 2467; steps hz high 0.020 -> 0.048 (p 0.0013), low 0.019 -> 0.453; exposure high p 3.7e-09 rel +87%, low rel +1099%; Phi selfish 1.785e+04
+baseline & $87$ & $94$ & $41^{**}$ & $2.8$ & $3.9^{**}$ & $2.7$ & $34.2^{**}$ \\
+$\kappa=10$ & $88$ & $85$ & $36^{**}$ & $5.2$ & $7.4^{**}$ & $5.5$ & $36.7^{**}$ \\
+$\kappa=40$ & $82$ & $94$ & $60^{**}$ & $1.7$ & $2.3^{**}$ & $1.9$ & $20.6^{**}$ \\
+$\beta_i=0$ & $82$ & $77$ & $33^{**}$ & $2.8$ & $4.1^{**}$ & $2.6$ & $11.2^{**}$ \\
+$\beta_i=1$ & $88$ & $91$ & $37^{**}$ & $2.5$ & $3.6^{**}$ & $2.7$ & $20.4^{**}$ \\
+$\beta_i=10$ & $85$ & $94$ & $67^{**}$ & $4.1$ & $5.4^{**}$ & $4.5$ & $38.7^{**}$ \\
+$\alpha=0$ & $86$ & $94$ & $41^{**}$ & $2.9$ & $4.2^{**}$ & $2.6$ & $33.4^{**}$ \\
+$\alpha=5$ & $86$ & $94$ & $41^{**}$ & $2.8$ & $4.0^{**}$ & $2.8$ & $33.8^{**}$ \\
+$\alpha=20$ & $87$ & $94$ & $42^{**}$ & $2.8$ & $3.8^{**}$ & $2.7$ & $33.3^{**}$ \\
+$\sigma_{\mathcal R}=0.05$ & $86$ & $94$ & $42^{**}$ & $2.7$ & $4.2^{**}$ & $2.8$ & $33.1^{**}$ \\
+$\sigma_{\mathcal R}=0.2$ & $88$ & $93$ & $43^{**}$ & $2.8$ & $3.9^{**}$ & $2.9$ & $32.6^{**}$ \\
+$\sigma_K=0.07$ & $76$ & $97$ & $80^{**}$ & $2.5$ & $3.5^{**}$ & $2.3$ & $22.5^{**}$ \\
+$\sigma_K=0.15$ & $91$ & $67$ & $11^{**}$ & $3.4$ & $4.4^{**}$ & $3.5$ & $24.9^{**}$ \\
+$T=2$ & $92$ & $93$ & $42^{**}$ & $2.9$ & $4.1^{**}$ & $2.7$ & $33.4^{**}$ \\
+$T=5$ & $88$ & $93$ & $42^{**}$ & $2.8$ & $3.6^{**}$ & $3.0$ & $33.8^{**}$ \\
+$R=1$ & $84$ & $94$ & $39^{**}$ & $1.5$ & $1.9$ & $1.6$ & $17.8^{**}$ \\
+$R=3$ & $91$ & $92$ & $44^{**}$ & $4.2$ & $6.0^{**}$ & $4.4$ & $46.6^{**}$ \\
+$\lambda=[20,20,10,10]$ & $76$ & $94$ & $58^{**}$ & $2.8$ & $5.6^{**}$ & $2.7$ & $19.0^{**}$ \\
+$\lambda=[250,250,10,10]$ & $90$ & $94$ & $35^{**}$ & $2.8$ & $3.4$ & $2.7$ & $41.9^{**}$ \\
+$n=2$ & $81$ & $96$ & $82^{**}$ & $2.8$ & $2.8$ & $3.9$ & $19.3^{**}$ \\
+$n=6$ & $89$ & $89$ & $22^{**}$ & $2.6$ & $5.2^{**}$ & $2.6$ & $30.5^{**}$ \\
+$n=8$ & $95$ & $85$ & $10^{**}$ & $3.1$ & $5.7^{**}$ & $2.7$ & $32.9^{**}$ \\
+% dPhi positive in 22 of 22, significant in 22; rounds won 76% to 95%
+% hazard_zone_unexplored: decreases in 22 of 22; significant change in 22
+% exposure_high: decreases in 0 of 22; significant change in 19
+% exposure_low: decreases in 0 of 22; significant change in 22
+% ===== sensitivity: value-based minus equal weights, paired, 22 conditions (Holm over the three displayed metrics x conditions)
+%   baseline    : hazard zone unexplored equal 66 -> value 41 (q 1.2e-07); exposure high 9.8 -> 3.9 (-60%, q 1.2e-07); exposure low 10.2 -> 34.2; vw exposure -9% (q 0.66); total exposure +90%
+%   kappa=10    : hazard zone unexplored equal 41 -> value 36 (q 0.17); exposure high 16.8 -> 7.4 (-56%, q 1.4e-07); exposure low 19.3 -> 36.7; vw exposure -29% (q 1.3e-05); total exposure +22%
+%   kappa=40    : hazard zone unexplored equal 85 -> value 60 (q 1.2e-07); exposure high 5.2 -> 2.3 (-57%, q 1.2e-07); exposure low 5.6 -> 20.6; vw exposure +1% (q 1); total exposure +112%
+%   beta=0      : hazard zone unexplored equal 36 -> value 33 (q 0.67); exposure high 7.5 -> 4.1 (-45%, q 3.3e-06); exposure low 6.7 -> 11.2; vw exposure -28% (q 1.5e-05); total exposure +8%
+%   beta=1      : hazard zone unexplored equal 44 -> value 37 (q 0.00025); exposure high 9.7 -> 3.6 (-63%, q 1.7e-06); exposure low 10.0 -> 20.4; vw exposure -34% (q 1.7e-05); total exposure +22%
+%   beta=10     : hazard zone unexplored equal 83 -> value 67 (q 1.2e-07); exposure high 10.2 -> 5.4 (-48%, q 1.7e-06); exposure low 10.7 -> 38.7; vw exposure +6% (q 1); total exposure +110%
+%   alpha=0     : hazard zone unexplored equal 65 -> value 41 (q 1.2e-07); exposure high 9.5 -> 4.2 (-56%, q 1.2e-07); exposure low 10.9 -> 33.4; vw exposure -7% (q 1); total exposure +84%
+%   alpha=5     : hazard zone unexplored equal 66 -> value 41 (q 1.2e-07); exposure high 9.3 -> 4.0 (-57%, q 1.2e-07); exposure low 10.7 -> 33.8; vw exposure -6% (q 1); total exposure +89%
+%   alpha=20    : hazard zone unexplored equal 64 -> value 42 (q 1.2e-07); exposure high 10.2 -> 3.8 (-62%, q 1.2e-07); exposure low 10.9 -> 33.3; vw exposure -15% (q 0.041); total exposure +77%
+%   sigmaR=0.05 : hazard zone unexplored equal 66 -> value 42 (q 1.2e-07); exposure high 9.7 -> 4.2 (-57%, q 1.2e-07); exposure low 10.3 -> 33.1; vw exposure -8% (q 1); total exposure +86%
+%   sigmaR=0.2  : hazard zone unexplored equal 64 -> value 43 (q 1.2e-07); exposure high 10.0 -> 3.9 (-61%, q 1.2e-07); exposure low 11.1 -> 32.6; vw exposure -14% (q 0.018); total exposure +74%
+%   sigmaK=0.07 : hazard zone unexplored equal 94 -> value 80 (q 1.2e-07); exposure high 7.3 -> 3.5 (-52%, q 1.1e-05); exposure low 6.4 -> 22.5; vw exposure -7% (q 1); total exposure +90%
+%   sigmaK=0.15 : hazard zone unexplored equal 18 -> value 11 (q 1.7e-06); exposure high 11.5 -> 4.4 (-61%, q 1.4e-07); exposure low 11.4 -> 24.9; vw exposure -32% (q 1.1e-06); total exposure +28%
+%   T=2         : hazard zone unexplored equal 63 -> value 42 (q 8.1e-07); exposure high 11.0 -> 4.1 (-62%, q 1.2e-07); exposure low 10.4 -> 33.4; vw exposure -17% (q 0.0048); total exposure +75%
+%   T=5         : hazard zone unexplored equal 66 -> value 42 (q 1.2e-07); exposure high 9.3 -> 3.6 (-61%, q 1.2e-07); exposure low 11.3 -> 33.8; vw exposure -10% (q 1); total exposure +81%
+%   hazards=1   : hazard zone unexplored equal 66 -> value 39 (q 1.2e-07); exposure high 5.2 -> 1.9 (-64%, q 1.4e-06); exposure low 5.8 -> 17.8; vw exposure -15% (q 0.43); total exposure +79%
+%   hazards=3   : hazard zone unexplored equal 67 -> value 44 (q 1.2e-07); exposure high 13.2 -> 6.0 (-55%, q 1.2e-07); exposure low 13.8 -> 46.6; vw exposure -4% (q 1); total exposure +95%
+%   ratio=2     : hazard zone unexplored equal 66 -> value 58 (q 4.5e-05); exposure high 9.8 -> 5.6 (-43%, q 3.2e-07); exposure low 10.2 -> 19.0; vw exposure +1% (q 1); total exposure +23%
+%   ratio=25    : hazard zone unexplored equal 66 -> value 35 (q 1.2e-07); exposure high 9.8 -> 3.4 (-65%, q 1.2e-07); exposure low 10.2 -> 41.9; vw exposure -50% (q 1.4e-07); total exposure +126%
+%   n=2         : hazard zone unexplored equal 93 -> value 82 (q 2e-07); exposure high 5.1 -> 2.8 (-45%, q 4.3e-07); exposure low 6.5 -> 19.3; vw exposure +4% (q 1); total exposure +90%
+%   n=6         : hazard zone unexplored equal 36 -> value 22 (q 1.2e-07); exposure high 12.8 -> 5.2 (-60%, q 1.2e-07); exposure low 12.2 -> 30.5; vw exposure -26% (q 4.9e-06); total exposure +42%
+%   n=8         : hazard zone unexplored equal 17 -> value 10 (q 4.3e-07); exposure high 14.4 -> 5.7 (-60%, q 1.2e-07); exposure low 17.3 -> 32.9; vw exposure -31% (q 1.2e-07); total exposure +22%
+% hazard zone unexplored lower under value-based than under equal weights in 22 of 22, significantly in 20; exceptions []; significantly higher in []
+% exposure high lower under value-based than under equal weights in 22 of 22, significantly in 22; exceptions []; significantly higher in []
+% vw exposure lower under value-based than under equal weights in 18 of 22, significantly in 10; exceptions ['kappa=40', 'beta=10', 'ratio=2', 'n=2']; significantly higher in []
+% ===== matched exploration: value-based at a larger risk weight versus equal weights (paired over seeds)
+%   value@kappa=40 vs equal@baseline hazard zone unexplored    : equal 0.658, value 0.604, d -0.0541 +-0.034 (-8%), p 0.0035
+%   value@kappa=40 vs equal@baseline map unexplored            : equal 0.3534, value 0.3508, d -0.0026 +-0.011 (-1%), p 0.35
+%   value@kappa=40 vs equal@baseline exposure high             : equal 9.832, value 2.264, d -7.57 +-1.3 (-77%), p 1.9e-09
+%   value@kappa=40 vs equal@baseline exposure low              : equal 10.2, value 20.6, d +10.4 +-1.7 (+102%), p 1.9e-09
+%   value@kappa=40 vs equal@baseline value-weighted exposure   : equal 1187, value 638.4, d -549 +-1.2e+02 (-46%), p 5.6e-09
+%   value@kappa=40 vs equal@baseline total exposure            : equal 40.06, value 45.72, d +5.66 +-3.4 (+14%), p 0.0043
+%   value@baseline vs equal@kappa=10 hazard zone unexplored    : equal 0.4078, value 0.4063, d -0.00145 +-0.025 (-0%), p 0.9
+%   value@baseline vs equal@kappa=10 map unexplored            : equal 0.2883, value 0.2866, d -0.00172 +-0.0094 (-1%), p 0.5
+%   value@baseline vs equal@kappa=10 exposure high             : equal 16.83, value 3.939, d -12.9 +-2.5 (-77%), p 1.9e-09
+%   value@baseline vs equal@kappa=10 exposure low              : equal 19.3, value 34.15, d +14.9 +-2.8 (+77%), p 1.9e-09
+%   value@baseline vs equal@kappa=10 value-weighted exposure   : equal 2069, value 1077, d -992 +-2.2e+02 (-48%), p 1.9e-09
+%   value@baseline vs equal@kappa=10 total exposure            : equal 72.26, value 76.18, d +3.92 +-3.9 (+5%), p 0.1
+% ===== ablation: each robot credited with its own marginal information
+%   value  vs selfish map unexplored              : selfish 0.4695, value 0.4775 (d +0.00801 +-0.0078, p 0.16)
+%   value  vs selfish hazard zone unexplored      : selfish 0.936, value 0.9358 (d -0.000153 +-0.00086, p 0.56)
+%   value  vs selfish safe zone unexplored        : selfish 0.2781, value 0.2896 (d +0.0115 +-0.012, p 0.16)
+%   value  vs selfish steps in hazard zone, high  : selfish 0.00625, value 0.00625 (d +0 +-0, p 1)
+%   value  vs selfish steps in hazard zone, low   : selfish 0.007083, value 0.007083 (d +0 +-0, p 1)
+%   value  vs selfish exposure, high              : selfish 2.811, value 2.75 (d -0.0607 +-0.14, p 0.29)
+%   value  vs selfish exposure, low               : selfish 2.702, value 2.782 (d +0.0794 +-0.18, p 0.39)
+%   value  vs selfish value-weighted exposure     : selfish 335.2, value 330.7 (d -4.48 +-12, p 0.4)
+%   value  vs selfish total exposure              : selfish 11.03, value 11.06 (d +0.0374 +-0.31, p 0.48)
+%   value  vs selfish min pairwise distance       : selfish 0.3205, value 0.3574 (d +0.0369 +-0.014, p 3.8e-05)
+%   value  vs selfish path overlap                : selfish 70.83, value 76.88 (d +6.05 +-12, p 0.76)
+%   equal  vs selfish map unexplored              : selfish 0.4695, equal 0.4741 (d +0.00459 +-0.0072, p 0.44)
+%   equal  vs selfish hazard zone unexplored      : selfish 0.936, equal 0.9354 (d -0.000531 +-0.0013, p 0.49)
+%   equal  vs selfish safe zone unexplored        : selfish 0.2781, equal 0.2844 (d +0.00633 +-0.0099, p 0.33)
+%   equal  vs selfish steps in hazard zone, high  : selfish 0.00625, equal 0.006667 (d +0.000417 +-0.00085, p 0.32)
+%   equal  vs selfish steps in hazard zone, low   : selfish 0.007083, equal 0.007083 (d +0 +-0, p 1)
+%   equal  vs selfish exposure, high              : selfish 2.811, equal 2.882 (d +0.0712 +-0.16, p 0.37)
+%   equal  vs selfish exposure, low               : selfish 2.702, equal 2.718 (d +0.0161 +-0.14, p 0.7)
+%   equal  vs selfish value-weighted exposure     : selfish 335.2, equal 342.6 (d +7.44 +-16, p 0.34)
+%   equal  vs selfish total exposure              : selfish 11.03, equal 11.2 (d +0.175 +-0.35, p 0.27)
+%   equal  vs selfish min pairwise distance       : selfish 0.3205, equal 0.3478 (d +0.0273 +-0.013, p 0.00058)
+%   equal  vs selfish path overlap                : selfish 70.83, equal 71.43 (d +0.603 +-8.4, p 0.95)
+%   state-matched: rounds won 80%, dPhi +9.31 +-4.4 (+0.8%), p 8.9e-05
+%   table row: own information & $80$ & $94$ & $94$ & $2.8$ & $2.8$ & $2.7$ & $2.8$ \\   (p: hz 0.56, high 0.29, low 0.39)
+% ===== diagnostics, sensitivity: 2070 trials, 690 altruistic trials
+%   largest decrease of Phi over sweeps in any altruistic round: -0.0e+00
+%   altruistic planner: median residual 9.5e-05; rounds at the sweep limit 28.2%; sweeps/round 5.39; gradient evaluations/round 205
+%   Hessian of Phi negative definite in 0.1% of altruistic planning rounds; baseline 0.0%, kappa=10 0.0%, kappa=40 0.0%, beta=0 0.0%, beta=1 0.0%, beta=10 0.2%, alpha=0 0.0%, alpha=5 0.0%, alpha=20 0.0%, sigmaR=0.05 0.0%, sigmaR=0.2 0.0%, sigmaK=0.07 0.7%, sigmaK=0.15 0.0%, T=2 0.3%, T=5 0.0%, hazards=1 0.0%, hazards=3 0.0%, ratio=2 0.2%, ratio=25 0.0%, n=2 1.0%, n=6 0.0%, n=8 0.0%, info=marginal 0.0%
