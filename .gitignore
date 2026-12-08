@@ -1,3 +1,5 @@
 __pycache__/
 figures/
 .vscode/
+robotarium/submissions/
+*.npy

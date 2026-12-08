@@ -1,6 +1,6 @@
 # Risk-Aware Exploration with Algorithmic Altruism
 
-Simulation code for the paper "Cooperative Risk-Aware Exploration in Heterogeneous Multi-Robot Systems Using Algorithmic Altruism" (B. A. Butler, J. Certório, J. P. Hespanha, M. Egerstedt).
+Code for the simulations and the Robotarium experiment of the paper "Cooperative Risk-Aware Exploration in Heterogeneous Multi-Robot Systems Using Algorithmic Altruism" (B. A. Butler, J. Certório, J. P. Hespanha, M. Egerstedt).
 
 This README documents the parameters and settings of the simulation study, including those that the paper omits for space, and how to reproduce every table and figure.
 
@@ -154,6 +154,38 @@ python timing.py
 - `paper_tables.py` prints every number quoted in Section V of the paper and the rows of Table II, and writes Fig. 2 and the sensitivity table. Its printed output for the committed results is `results/paper_tables.txt`.
 - `figures.py` writes the two panels of Fig. 1.
 
+## Robotarium experiment (`robotarium/`)
+
+`robotarium/experiment.py` runs one planner in one scenario on the [Robotarium](https://www.robotarium.gatech.edu/) with the utility, planner, and initialization above. Hardware changes three things:
+
+- A waypoint is executed by a proportional position controller (speed limit 0.11 m/s) with the Robotarium barrier certificate (safety radius 0.22 m between the controlled points, which are 0.05 m ahead of the axles). All robots switch to their next waypoint together, when every robot is within 0.02 m of its waypoint, after 300 control steps, or when the barrier certificate holds the team still for 45 control steps.
+- The position recorded for an executed step is the measured position at that switch. The coverage history and the next planning round use the measured positions.
+- Waypoints are confined to `[-1.4, 1.4] x [-0.85, 0.85]` so that the robots stay clear of the edge of the testbed (`[-1.6, 1.6] x [-1, 1]`). The domain of the utility is unchanged.
+
+The [Robotarium Python simulator](https://github.com/robotarium/robotarium_python_simulator) is not part of this repository. Clone it elsewhere and install it (`pip install .` in the clone, which also installs CVXOPT). The code was checked against the simulator as of October 2026. Then, from the root of this repository:
+
+```
+python robotarium/experiment.py --relatedness value            # fixed scenario of Fig. 1
+python robotarium/experiment.py --relatedness selfish --scenario random --seed 1 --fast
+python robotarium/build_submission.py                           # one self-contained file per run
+python robotarium/build_submission.py --scenario random --seeds 1 2 --relatedness selfish value
+```
+
+`--fast` runs the simulator without waiting for real time, and `--help` lists the other options. The settings of a run are the `CONFIG` dictionary at the top of `experiment.py`. At the end of a run the simulator reports whether the Robotarium would accept it (no collisions, no robot outside the testbed).
+
+The Robotarium takes a flat set of uploaded files, so `build_submission.py` writes `robotarium/submissions/<name>.py` (not tracked). Each file contains `src/` and the experiment with one configuration, and records the commit it was built from. A run is submitted by uploading that single file as the main file, with four robots; a run of 40 steps takes two to four minutes on the testbed.
+
+A run prints its configuration and a line of metrics to the log: the closed-loop metrics of `src/metrics.py` from the measured positions, the distance to the waypoint at each switch (`tracking_error_*`), the number of waypoints not reached, the share of control steps in which the barrier certificate changes the commanded velocity by more than 0.01 m/s (its solver is accurate to a few mm/s) and the mean change, and the planning time. It also saves `<name>.npy`, a dictionary loaded with `np.load(path, allow_pickle=True).item()`:
+
+| Key in `<name>.npy` | Content |
+| --- | --- |
+| `config`, `starts`, `hazards` | the run |
+| `history` | measured positions at the waypoint switches, shape `(n, steps + 1, 2)`; the input of `src/metrics.py` |
+| `target`, `arrival_reason`, `arrival_time`, `arrival_control_step` | commanded waypoint of every executed step, why the team moved on (0 reached, 1 timeout, 2 held by the barrier certificate), and when |
+| `t`, `pose`, `goal`, `step_of` | per control step: wall-clock time, poses `(3, n)`, current waypoints, index of the executed step |
+| `dxi_nominal`, `dxi_safe`, `dxu` | per control step: velocity of the position controller, velocity after the barrier certificate, unicycle command |
+| `plan`, `plan_initial`, `plan_start`, `plan_time`, `plan_sweeps`, `plan_n_grad`, `plan_residual`, `plan_phi`, `plan_control_step` | per planning round |
+
 ## Tests (`tests/test_model.py`)
 
 - Every gradient against finite differences, for team and marginal information and for selfish, value-based, and equal relatedness.
@@ -176,3 +208,5 @@ python timing.py
 | `paper_tables.py` | Statistics, table rows, Fig. 2. |
 | `figures.py` | Fig. 1. |
 | `timing.py` | Planning-time measurement. |
+| `robotarium/experiment.py` | Robotarium experiment. |
+| `robotarium/build_submission.py` | Single-file Robotarium submissions. |
